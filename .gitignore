@@ -1,0 +1,36 @@
+# Duo Consensus runtime artifacts
+.duo/
+runs/
+tmp/
+metadata.txt
+status.txt
+checksums.txt
+final-consensus.md
+consensus.md
+consensus-resolution.md
+watchdog.md
+prompts/
+turns/
+logs/
+snapshot/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Secrets/local config
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secret*
+token*
